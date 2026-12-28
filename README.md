@@ -1933,3 +1933,11 @@ swapchain, so nothing in the table under [Status](#status) can be verified there
 
 MIT — see [LICENSE](LICENSE). This covers only the code in this repository (`src/`, `shaders/`,
 `host/`); the dependencies above keep their own licenses.
+
+
+## Maintenance Status
+This repository is maintained on a best-effort basis.
+Response times may be slow. Critical bugs will be prioritized.
+Feature requests may be deferred or closed.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
