@@ -1960,3 +1960,13 @@ DLSS5-Feeder supports multiple languages via `messages_*.properties` resource bu
 2. Translate all ~400 keys
 3. Open a PR with `i18n: zh` in title
 4. A native speaker reviews before merge
+
+
+## 🤝 Contributing / 贡献
+EN: Issues and PRs are welcome.
+CN: 欢迎提交 Issue 和 PR。
+## 📄 License / 许可证
+EN: MIT License.
+CN: MIT 开源协议。
+EN: Give a star if helpful.
+CN: 有用欢迎 Star ⭐
